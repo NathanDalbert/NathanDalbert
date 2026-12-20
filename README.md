@@ -1,6 +1,6 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=ff4d4d&height=90&section=header"/>
 
-<h2 align="center">🎓💻 Estudante Universitário de Engenharia de Software</h2>
+<h2 align="center">🎓💻 Estudante Universitário de Engenharia de SoftwareE</h2>
 <h3 align="center">🌍 Localizado no coração do Brasil 🇧🇷</h3>
 
 <p align="center">
@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="mailto:nathandalbert@gmail.com">
-    <img src="https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=microsoft-outlook&logoColor=E94D5F" alt="Email">
+    <img src="https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=microsoft-outloo&logoColor=E94D5F" alt="Email">
   </a>
   <a href="https://www.linkedin.com/in/nathan-dalbert-48b289193/">
     <img src="https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=30A3DC" alt="LinkedIn">
