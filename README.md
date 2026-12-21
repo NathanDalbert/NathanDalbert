@@ -65,6 +65,12 @@
 | **Agendify**<br>[Código](https://github.com/NathanDalbert/agendify) | API para gestão de agendamentos com autenticação JWT, horários de prestadores e cancelamentos.<br>`Django` `DRF` `JWT` |
 | **Arraiaware (RPE)**<br>[Código](https://github.com/NathanDalbert/Arraiaware-backend) | Projeto em equipe: plataforma que centraliza e automatiza a avaliação de desempenho e o engajamento de colaboradores.<br>`NestJS` `Prisma` `TypeScript` |
 
+## 📊 Estatísticas do GitHub
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=NathanDalbert&theme=dark&hide_border=true&ring=ff4d4d&fire=ff4d4d&currStreakLabel=ff4d4d" alt="Estatísticas de sequência de contribuições do GitHub de NathanDalbert">
+</p>
+
 ## 🐍 Contribuições
 
 <p align="center">
