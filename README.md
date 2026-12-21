@@ -1,75 +1,78 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=ff4d4d&height=90&section=header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=ff4d4d&height=90&section=header" alt=""/>
 
-<h2 align="center">🎓💻 Estudante Universitário de Engenharia de SoftwareE</h2>
-<h3 align="center">🌍 Localizado no coração do Brasil 🇧🇷</h3>
+<h1 align="center">Nathan Dalbert</h1>
+
+<p align="center">
+  🎓 Estudante de Engenharia de Software na UPE (Universidade de Pernambuco)<br>
+  📍 Pernambuco, Brasil 🇧🇷
+</p>
 
 <p align="center">
   <em>"Transformando ideias em código, e código em soluções que impactam o mundo."</em>
 </p>
 
 <p align="center">
-  <a href="mailto:nathandalbert@gmail.com">
-    <img src="https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=microsoft-outloo&logoColor=E94D5F" alt="Email">
-  </a>
-  <a href="https://www.linkedin.com/in/nathan-dalbert-48b289193/">
-    <img src="https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=30A3DC" alt="LinkedIn">
-  </a>
-  <a href="https://www.instagram.com/nathandalbert/">
-    <img src="https://img.shields.io/badge/Instagram-000?style=for-the-badge&logo=instagram" alt="Instagram">
-  </a>
+  <a href="mailto:nathandalbert@gmail.com"><img src="https://img.shields.io/badge/E--mail-000?style=for-the-badge&logo=gmail&logoColor=ff4d4d" alt="E-mail"></a>
+  <a href="https://www.linkedin.com/in/nathan-dalbert-48b289193/"><img src="https://img.shields.io/badge/LinkedIn-000?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/nathandalbert/"><img src="https://img.shields.io/badge/Instagram-000?style=for-the-badge&logo=instagram&logoColor=ff4d4d" alt="Instagram"></a>
 </p>
 
----
+## 👨‍💻 Sobre mim
 
-<div align="center">
-  <!-- Estatísticas (com commits privados e todos os commits) -->
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=NathanDalbert&show_icons=true&count_private=true&include_all_commits=true&theme=dark&bg_color=000000" />
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NathanDalbert&layout=compact&theme=dark&bg_color=000000" />
-</div>
+- Desenvolvo aplicações de ponta a ponta: APIs em Java e Spring, interfaces em React e apps em Flutter.
+- 🌱 Agora: evoluindo o **AgroMapping** (API Spring + app Flutter).
 
-<div align="center">
-  <!-- Streak de commits -->
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=NathanDalbert&theme=dark&hide_border=true&locale=pt_BR&background=00000000" alt="GitHub Streak" />
-</div>
+## 🛠️ Tecnologias
 
----
+**Linguagens**<br>
+![Java](https://img.shields.io/badge/Java-000?style=for-the-badge&logo=openjdk&logoColor=ff4d4d)
+![Python](https://img.shields.io/badge/Python-000?style=for-the-badge&logo=python&logoColor=ff4d4d)
+![TypeScript](https://img.shields.io/badge/TypeScript-000?style=for-the-badge&logo=typescript&logoColor=ff4d4d)
+![JavaScript](https://img.shields.io/badge/JavaScript-000?style=for-the-badge&logo=javascript&logoColor=ff4d4d)
+![Dart](https://img.shields.io/badge/Dart-000?style=for-the-badge&logo=dart&logoColor=ff4d4d)
 
-<div align="center">
-  <!-- Gráfico de atividade -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=NathanDalbert&bg_color=0d1117&color=ffffff&line=ff4d4d&point=ffffff&area=true&hide_border=true" alt="Gráfico de Atividade" />
-</div>
+**Back-end**<br>
+![Spring](https://img.shields.io/badge/Spring-000?style=for-the-badge&logo=spring&logoColor=ff4d4d)
+![Django](https://img.shields.io/badge/Django-000?style=for-the-badge&logo=django&logoColor=ff4d4d)
+![FastAPI](https://img.shields.io/badge/FastAPI-000?style=for-the-badge&logo=fastapi&logoColor=ff4d4d)
+![NestJS](https://img.shields.io/badge/NestJS-000?style=for-the-badge&logo=nestjs&logoColor=ff4d4d)
+![Node.js](https://img.shields.io/badge/Node.js-000?style=for-the-badge&logo=nodedotjs&logoColor=ff4d4d)
 
----
+**Front-end e mobile**<br>
+![React](https://img.shields.io/badge/React-000?style=for-the-badge&logo=react&logoColor=ff4d4d)
+![Vite](https://img.shields.io/badge/Vite-000?style=for-the-badge&logo=vite&logoColor=ff4d4d)
+![Flutter](https://img.shields.io/badge/Flutter-000?style=for-the-badge&logo=flutter&logoColor=ff4d4d)
 
-<div align="center">
-  <h2>🛠️ Tecnologias</h2>
-</div>
+**Banco de dados**<br>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000?style=for-the-badge&logo=postgresql&logoColor=ff4d4d)
+![MySQL](https://img.shields.io/badge/MySQL-000?style=for-the-badge&logo=mysql&logoColor=ff4d4d)
+![SQLite](https://img.shields.io/badge/SQLite-000?style=for-the-badge&logo=sqlite&logoColor=ff4d4d)
+![Prisma](https://img.shields.io/badge/Prisma-000?style=for-the-badge&logo=prisma&logoColor=ff4d4d)
+
+**Ferramentas**<br>
+![Git](https://img.shields.io/badge/Git-000?style=for-the-badge&logo=git&logoColor=ff4d4d)
+![Maven](https://img.shields.io/badge/Maven-000?style=for-the-badge&logo=apachemaven&logoColor=ff4d4d)
+![VS Code](https://img.shields.io/badge/VS_Code-000?style=for-the-badge)
+![IntelliJ](https://img.shields.io/badge/IntelliJ-000?style=for-the-badge&logo=intellijidea&logoColor=ff4d4d)
+![PyCharm](https://img.shields.io/badge/PyCharm-000?style=for-the-badge&logo=pycharm&logoColor=ff4d4d)
+
+## 🚀 Projetos em destaque
+
+| Projeto | Sobre |
+|---|---|
+| **AgroMapping**<br>[API](https://github.com/NathanDalbert/Agro_Mapping) · [App](https://github.com/NathanDalbert/Agro_Mapping_F) | Mapeia feiras agrícolas e permite reservar frutas e verduras direto dos produtores locais.<br>`Java` `Spring` `PostgreSQL` `Flutter` |
+| **RocketLab Store**<br>[Código](https://github.com/NathanDalbert/Rocket_Lab_Store) · [Demo](https://rocket-lab-store.vercel.app) | Loja virtual com catálogo de produtos e carrinho de compras, publicada na Vercel.<br>`React` `TypeScript` `Vite` |
+| **Agendify**<br>[Código](https://github.com/NathanDalbert/agendify) | API para gestão de agendamentos com autenticação JWT, horários de prestadores e cancelamentos.<br>`Django` `DRF` `JWT` |
+| **Arraiaware (RPE)**<br>[Código](https://github.com/NathanDalbert/Arraiaware-backend) | Projeto em equipe: plataforma que centraliza e automatiza a avaliação de desempenho e o engajamento de colaboradores.<br>`NestJS` `Prisma` `TypeScript` |
+
+## 🐍 Contribuições
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=7fa7bb&size=20&vCenter=true&width=1000&lines=Tecnologias+aprendidas+ou+em+aprendizagem:" alt="Typing SVG"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NathanDalbert/NathanDalbert/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NathanDalbert/NathanDalbert/output/github-contribution-grid-snake.svg">
+    <img src="https://raw.githubusercontent.com/NathanDalbert/NathanDalbert/output/github-contribution-grid-snake.svg" alt="Animação da cobrinha percorrendo o gráfico de contribuições do GitHub">
+  </picture>
 </p>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,java,git,react,nodejs,postgresql,spring,sqlite,flutter,fastapi,maven,mysql,vite" />
-</p>
-
----
-
-<div align="center">
-  <h2>🧠 IDEs</h2>
-</div>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/VSCode-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyCharm-000000.svg?&style=for-the-badge&logo=PyCharm&logoColor=white"/>
-  <img src="https://img.shields.io/badge/IntelliJ-000000.svg?&style=for-the-badge&logo=IntelliJ&logoColor=white"/>
-</p>
-
----
-
-### 🐍 Minha Cobra de Contribuições
-<div align="center">
-  <img src="https://raw.githubusercontent.com/NathanDalbert/NathanDalbert/output/github-contribution-grid-snake.svg" alt="Snake animation"/>
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=ff4d4d&height=90&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=ff4d4d&height=90&section=footer" alt=""/>
